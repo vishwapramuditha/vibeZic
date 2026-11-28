@@ -1,9 +1,9 @@
 {
-  "name": "vibezic",
-  "displayName": "VibeZic - Vibe Code Security Scanner",
+  "name": "vibezik",
+  "displayName": "vibeZik - Vibe Code Security Scanner",
   "description": "Real-time security vulnerability and bug scanner for vibe-coded projects. Detects OWASP Top 10, CWE/SANS Top 25 issues with zero API keys required.",
   "version": "0.1.0",
-  "publisher": "VishwaPramuditha",
+  "publisher": "snowman",
   "license": "MIT",
   "icon": "assets/icon.png",
   "engines": {
@@ -53,22 +53,22 @@
     "commands": [
       {
         "command": "vibezic.scanWorkspace",
-        "title": "VibeZic: Scan Entire Workspace",
+        "title": "vibeZik: Scan Entire Workspace",
         "icon": "$(shield)"
       },
       {
         "command": "vibezic.scanFile",
-        "title": "VibeZic: Scan Current File",
+        "title": "vibeZik: Scan Current File",
         "icon": "$(search)"
       },
       {
         "command": "vibezic.showReport",
-        "title": "VibeZic: Show Security Report",
+        "title": "vibeZik: Show Security Report",
         "icon": "$(graph)"
       },
       {
         "command": "vibezic.clearDiagnostics",
-        "title": "VibeZic: Clear All Findings",
+        "title": "vibeZik: Clear All Findings",
         "icon": "$(clear-all)"
       }
     ],
@@ -89,7 +89,7 @@
       ]
     },
     "configuration": {
-      "title": "VibeZic Security Scanner",
+      "title": "vibeZik Security Scanner",
       "properties": {
         "vibezic.enableRealTimeScan": {
           "type": "boolean",
@@ -123,7 +123,7 @@
       "explorer": [
         {
           "id": "vibezicFindings",
-          "name": "VibeZic Security Findings",
+          "name": "vibeZik Security Findings",
           "icon": "$(shield)",
           "contextualTitle": "Security Findings"
         }
@@ -133,7 +133,7 @@
       "activitybar": [
         {
           "id": "vibezic",
-          "title": "VibeZic Security",
+          "title": "vibeZik Security",
           "icon": "$(shield)"
         }
       ]

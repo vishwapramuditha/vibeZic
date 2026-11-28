@@ -1,5 +1,5 @@
 /**
- * VibeZic — VS Code Security Extension
+ * vibeZik — VS Code Security Extension
  * Entry point: extension.ts
  * 
  * Activated on supported language files. Provides:
@@ -17,7 +17,7 @@ import { SecurityHoverProvider } from './providers/hoverProvider';
 import { FindingsTreeProvider } from './providers/findingsTreeProvider';
 
 export function activate(context: vscode.ExtensionContext): void {
-  console.log('[VibeZic] Extension activating…');
+  console.log('[vibeZik] Extension activating…');
 
   // Core diagnostic collection (shows in Problems panel)
   const diagnosticCollection = vscode.languages.createDiagnosticCollection('vibezic');
@@ -64,7 +64,7 @@ export function activate(context: vscode.ExtensionContext): void {
     vscode.commands.registerCommand('vibezic.scanFile', async () => {
       const editor = vscode.window.activeTextEditor;
       if (!editor) {
-        vscode.window.showWarningMessage('VibeZic: Open a file first.');
+        vscode.window.showWarningMessage('vibeZik: Open a file first.');
         return;
       }
       const findings = scanner.scanDocument(editor.document);
@@ -72,10 +72,10 @@ export function activate(context: vscode.ExtensionContext): void {
       codeLensProvider.refresh();
 
       if (findings.length === 0) {
-        vscode.window.showInformationMessage('✅ VibeZic: No security issues found in this file.');
+        vscode.window.showInformationMessage('✅ vibeZik: No security issues found in this file.');
       } else {
         vscode.window.showWarningMessage(
-          `🔴 VibeZic: Found ${findings.length} security issue(s). Check the Problems panel.`
+          `🔴 vibeZik: Found ${findings.length} security issue(s). Check the Problems panel.`
         );
       }
     })
@@ -89,10 +89,10 @@ export function activate(context: vscode.ExtensionContext): void {
       codeLensProvider.refresh();
       const total = [...scanner.getAllFindings().values()].reduce((s, f) => s + f.length, 0);
       if (total === 0) {
-        vscode.window.showInformationMessage('✅ VibeZic: Workspace is clean — no security issues found!');
+        vscode.window.showInformationMessage('✅ vibeZik: Workspace is clean — no security issues found!');
       } else {
         const action = await vscode.window.showWarningMessage(
-          `🔴 VibeZic: Found ${total} security issue(s) across the workspace.`,
+          `🔴 vibeZik: Found ${total} security issue(s) across the workspace.`,
           'View Report'
         );
         if (action === 'View Report') {
@@ -115,7 +115,7 @@ export function activate(context: vscode.ExtensionContext): void {
       scanner.clearAll();
       treeProvider.refresh();
       codeLensProvider.refresh();
-      vscode.window.showInformationMessage('VibeZic: Cleared all findings.');
+      vscode.window.showInformationMessage('vibeZik: Cleared all findings.');
     })
   );
 
@@ -140,9 +140,9 @@ export function activate(context: vscode.ExtensionContext): void {
     });
   }
 
-  console.log('[VibeZic] Extension activated ✓');
+  console.log('[vibeZik] Extension activated ✓');
 }
 
 export function deactivate(): void {
-  console.log('[VibeZic] Extension deactivated.');
+  console.log('[vibeZik] Extension deactivated.');
 }

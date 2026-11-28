@@ -28,7 +28,7 @@ export class ReportPanel {
 
     const panel = vscode.window.createWebviewPanel(
       'vibezicReport',
-      'VibeZic Security Report',
+      'vibeZik Security Report',
       vscode.ViewColumn.Two,
       {
         enableScripts: true,
@@ -93,7 +93,7 @@ export class ReportPanel {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VibeZic Security Report</title>
+<title>vibeZik Security Report</title>
 <style>
   :root {
     --bg: var(--vscode-editor-background);
@@ -129,7 +129,7 @@ export class ReportPanel {
 </head>
 <body>
 
-<h1>🛡️ VibeZic Security Report</h1>
+<h1>🛡️ vibeZik Security Report</h1>
 <p class="subtitle">Generated ${new Date().toLocaleString()} — 100% offline analysis · OWASP Top 10 · CWE/SANS Top 25</p>
 
 <div class="risk-score" style="border-color: ${riskColour}; color: ${riskColour}">
@@ -161,7 +161,7 @@ ${fileRows.length === 0
     </table>`}
 
 <p style="opacity:.4; font-size:.75rem; margin-top:28px;">
-  VibeZic is open source (MIT) · Rules based on OWASP 2021, CWE, NIST SP 800-53 · No data leaves your machine
+  vibeZik is open source (MIT) · Rules based on OWASP 2021, CWE, NIST SP 800-53 · No data leaves your machine
 </p>
 </body>
 </html>`;

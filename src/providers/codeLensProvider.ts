@@ -1,7 +1,7 @@
 /**
  * CodeLens Provider
  * Shows an inline "🔴 N issues" / "✅ Clean" lens above each function
- * that has findings reported by VibeZic.
+ * that has findings reported by vibeZik.
  */
 
 import * as vscode from 'vscode';
@@ -24,7 +24,7 @@ export class SecurityCodeLensProvider implements vscode.CodeLensProvider {
         new vscode.CodeLens(
           new vscode.Range(0, 0, 0, 0),
           {
-            title: '✅ VibeZic: No security issues detected',
+            title: '✅ vibeZik: No security issues detected',
             command: '',
           }
         ),
@@ -45,7 +45,7 @@ export class SecurityCodeLensProvider implements vscode.CodeLensProvider {
       const ids = fs.map((f) => f.rule.id).join(', ');
       lenses.push(
         new vscode.CodeLens(range, {
-          title: `🔴 VibeZic: ${fs.length} issue(s) — ${ids}`,
+          title: `🔴 vibeZik: ${fs.length} issue(s) — ${ids}`,
           command: 'vibezic.showReport',
           tooltip: fs.map((f) => `${f.rule.id}: ${f.rule.description}`).join('\n'),
         })

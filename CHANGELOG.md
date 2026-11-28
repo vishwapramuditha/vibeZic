@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to **VibeZic** are documented here.  
+All notable changes to **vibeZik** are documented here.  
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [0.1.0] — 2026-11-28

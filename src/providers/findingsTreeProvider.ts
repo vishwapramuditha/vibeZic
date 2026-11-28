@@ -1,6 +1,6 @@
 /**
  * Findings Tree View Provider
- * Populates the VibeZic sidebar panel with a tree of findings grouped by file.
+ * Populates the vibeZik sidebar panel with a tree of findings grouped by file.
  */
 
 import * as vscode from 'vscode';
@@ -54,7 +54,7 @@ export class FindingsTreeProvider implements vscode.TreeDataProvider<TreeNode> {
           vscode.TreeItemCollapsibleState.None,
           new vscode.ThemeIcon('pass')
         );
-        clean.tooltip = 'Run VibeZic: Scan to analyse your code.';
+        clean.tooltip = 'Run vibeZik: Scan to analyse your code.';
         return [clean];
       }
 

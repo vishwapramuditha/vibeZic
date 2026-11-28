@@ -1,5 +1,5 @@
 /**
- * VibeZic Security Rules Engine
+ * vibeZik Security Rules Engine
  * 
  * Based on real-world security frameworks:
  *   - OWASP Top 10 (2021)

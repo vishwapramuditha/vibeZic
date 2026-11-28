@@ -1,5 +1,10 @@
-node_modules/
-out/
+.vscode/**
+.vscode-test/**
+.github/**
+src/**
+.gitignore
+tsconfig.json
+**/*.map
+**/*.ts
+!out/**/*.js
 *.vsix
-.vscode-test/
-*.js.map

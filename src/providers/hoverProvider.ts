@@ -31,7 +31,7 @@ export class SecurityHoverProvider implements vscode.HoverProvider {
     md.isTrusted = true;
 
     for (const f of matches) {
-      md.appendMarkdown(`### 🔴 VibeZic — ${f.rule.id}: ${f.rule.name}\n\n`);
+      md.appendMarkdown(`### 🔴 vibeZik — ${f.rule.id}: ${f.rule.name}\n\n`);
       md.appendMarkdown(`**Severity:** ${f.rule.severity.toUpperCase()}  \n`);
       md.appendMarkdown(`**Category:** ${f.rule.category}  \n`);
       md.appendMarkdown(`**Standard:** ${f.rule.cwe} · ${f.rule.owasp}  \n\n`);

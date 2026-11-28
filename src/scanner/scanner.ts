@@ -1,5 +1,5 @@
 /**
- * VibeZic Scanner Engine
+ * vibeZik Scanner Engine
  * 
  * Multi-pass scanner:
  *  Pass 1 — Regex pattern matching (fast, low-level)
@@ -122,7 +122,7 @@ export class Scanner {
     await vscode.window.withProgress(
       {
         location: vscode.ProgressLocation.Notification,
-        title: 'VibeZic: Scanning workspace for security issues…',
+        title: 'vibeZik: Scanning workspace for security issues…',
         cancellable: true,
       },
       async (progress, token) => {
@@ -165,7 +165,7 @@ export class Scanner {
         `[${f.rule.id}] ${f.rule.name} (${f.rule.cwe} · ${f.rule.owasp})`,
         severity
       );
-      diag.source = 'VibeZic';
+      diag.source = 'vibeZik';
       diag.code = {
         value: f.rule.id,
         target: vscode.Uri.parse(`https://cwe.mitre.org/data/definitions/${f.rule.cwe.replace('CWE-', '')}.html`),

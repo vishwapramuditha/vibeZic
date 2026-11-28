@@ -1,19 +1,19 @@
-# 🛡️ VibeZic — Vibe Code Security Scanner
+# 🛡️ vibeZik — Vibe Code Security Scanner
 
 **A free, open-source VS Code extension that finds security vulnerabilities and bugs in AI/vibe-coded projects — 100% offline, no API keys required.**
 
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/VishwaPramuditha.vibezic?label=VS%20Code%20Marketplace&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=VishwaPramuditha.vibezic)
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/snowman.vibezik?label=VS%20Code%20Marketplace&logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=snowman.vibezik)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![OWASP Top 10](https://img.shields.io/badge/OWASP-Top%2010%202021-red)](https://owasp.org/Top10/)
 [![CWE/SANS Top 25](https://img.shields.io/badge/CWE%2FSANS-Top%2025-orange)](https://cwe.mitre.org/top25/)
 
 ---
 
-## 🤔 Why VibeZic?
+## 🤔 Why vibeZik?
 
 The rise of **vibe coding** (AI-assisted rapid development) is producing apps faster than ever — but also introducing security holes that AI tools don't always catch: hardcoded secrets, SQL injection, XSS, insecure deserialization, and more.
 
-**VibeZic** bridges that gap. It is a real-time, in-editor security scanner that:
+**vibeZik** bridges that gap. It is a real-time, in-editor security scanner that:
 
 - 🔴 Flags vulnerabilities **as you code**, right in the editor
 - 📋 Reports findings mapped to **OWASP, CWE, and NIST** standards  
@@ -81,20 +81,20 @@ The rise of **vibe coding** (AI-assisted rapid development) is producing apps fa
 
 ### Install from VS Code Marketplace
 
-Search **"VibeZic"** in the Extensions panel (`Ctrl+Shift+X`) or:
+Search **"vibeZik"** in the Extensions panel (`Ctrl+Shift+X`) or:
 
 ```
-ext install VishwaPramuditha.vibezic
+ext install snowman.vibezik
 ```
 
 ### Commands
 
 | Command | Description |
 |---|---|
-| `VibeZic: Scan Current File` | Scan the active editor |
-| `VibeZic: Scan Entire Workspace` | Scan all supported files |
-| `VibeZic: Show Security Report` | Open the interactive HTML report |
-| `VibeZic: Clear All Findings` | Remove all diagnostics |
+| `vibeZik: Scan Current File` | Scan the active editor |
+| `vibeZik: Scan Entire Workspace` | Scan all supported files |
+| `vibeZik: Show Security Report` | Open the interactive HTML report |
+| `vibeZik: Clear All Findings` | Remove all diagnostics |
 
 ### Configuration (`settings.json`)
 
@@ -120,7 +120,7 @@ ext install VishwaPramuditha.vibezic
 
 ## 🏛️ Security Frameworks Used
 
-VibeZic's rules are grounded in real-world industry standards:
+vibeZik's rules are grounded in real-world industry standards:
 
 - **[OWASP Top 10 (2021)](https://owasp.org/Top10/)** — The most critical web security risks
 - **[CWE/SANS Top 25](https://cwe.mitre.org/top25/)** — Most dangerous software weaknesses
